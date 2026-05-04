@@ -1,0 +1,19 @@
+section{
+    background-color: blue;
+    height: 500px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+h1{
+font-size: 50px;
+}
+hr{
+        width: 50px;
+    }
+p{
+     font-size: 30px;
+}
