@@ -1,0 +1,22 @@
+section{
+    background-color: rgb(91, 48, 132);
+    height: 500px;
+    border-radius: 20;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+h1{
+    font-size: 50;
+}
+
+hr{
+    width: 50%;
+}
+
+p{
+    font-size: 30px;
+}
