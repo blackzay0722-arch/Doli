@@ -1,0 +1,21 @@
+section{
+background-color: aqua;
+height: 500px;
+border-radius: 20px;
+text-align: center;
+display: flex;
+justify-content: center;
+flex-direction: column;
+}
+
+h1{
+font-size: 50PX;
+}
+
+hr{
+    width: 50%;
+}
+
+p{
+    font-size: 30px;
+}
